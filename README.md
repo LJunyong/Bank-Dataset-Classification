@@ -1,9 +1,9 @@
-# 은행 데이터 세트를 사용한 이진 분류
-## (Binary Classification with a Bank Dataset, Kaggle)
+## 은행 데이터 세트를 사용한 이진 분류
+### (Binary Classification with a Bank Dataset, Kaggle)
 ### Score: 0.96941 (Private, ROC-AUC)
-Train ROC-AUC: 0.9781661173768068
-CV ROC-AUC: 0.9689186484235849
-Kaggle Private(ROC-AUC): 0.96941
+Train ROC-AUC: 0.9781661173768068  
+CV ROC-AUC: 0.9689186484235849   
+Kaggle Private(ROC-AUC): 0.96941  
 *여러 시행착오가 있었지만, 최종 결과만 기록하였다(2026.12.17)
 
 고객이 은행 정기예금에 가입할지 여부를 예측하는 것이 목표이다.  
@@ -22,5 +22,5 @@ Kaggle Private(ROC-AUC): 0.96941
 
 최종 모델은 XGBoost 분류기이며, 탐색에서 선택된 주요 파라미터는 모델 카드에서 확인할 수 있다.
 #### 향후 실험 설계 및 평가 방향
-1. 피처 중요도 검증, 평가:  EDA를 통해 데이터 패턴을 분석하고 메인 파생 피처를 설계하여 각 피처 조합의 기여도를 정량적으로 검증할 계획이다.
-2. 다양한 모델 앙상블 및 튜닝 시도:  단일 모델(XGBoost)과 랜덤서치(RandomizedSearchCV) 이외에도 베이지안 최적화(Optuna), 그리고 LightGBM, CatBoost 등 이종 모델 앙상블(Ensemble)을 사용하여 모델의 성능 향상 여부를 비교, 검증할 계획이다.
+1. 피처 중요도 검증, 평가:  EDA를 통해 데이터 패턴을 분석하고 메인 파생 피처를 설계하여 각 피처 조합의 기여도를 정량적으로 검증할 계획이다.  
+2. 다양한 모델 앙상블 및 튜닝 시도:  단일 모델(XGBoost)과 랜덤서치(RandomizedSearchCV) 이외에도 베이지안 최적화(Optuna), 그리고 LightGBM, CatBoost 등 이종 모델 앙상블(Ensemble)을 사용하여 모델의 성능 향상 여부를 비교, 검증할 계획이다.  
